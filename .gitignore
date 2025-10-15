@@ -59,6 +59,9 @@ Thumbs.db
 # *.json
 # *.parquet
 
+# PhysioNet training data (too large for GitHub)
+physionet.org/files/challenge-2019/1.0.0/training/
+
 # Logs
 *.log
 logs/
