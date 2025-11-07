@@ -48,6 +48,14 @@ Thumbs.db
 .ipynb_checkpoints
 
 # Model files (can be large)
+models/*.pkl
+models/*.joblib
+
+# Large data files
+data/raw/
+data/interim/
+data/processed/
+physionet.org/
 *.pkl
 *.joblib
 *.h5
